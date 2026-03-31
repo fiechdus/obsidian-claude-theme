@@ -367,7 +367,7 @@ tr:hover {
 
 .view-content {
   padding: 2em 4em;
-  max-width: 850px;
+  width: 100%;
   margin: 0 auto;
 }
 
